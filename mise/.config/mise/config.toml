@@ -1,5 +1,5 @@
 [tools]
-nodejs = '26.13.1'
+nodejs = '26.14.0'
 python = '3.15.2'
 awscli = '2.42.1'
 go = "1.27.4"
@@ -9,7 +9,7 @@ direnv="2.38.2"
 usage = "7.3.0"
 aws-sam-cli="1.172.1"
 lazydocker="latest"
-pnpm = "12.23.0"
+pnpm = "12.25.1"
 opentofu = "1.13.0"
 jq = "latest"
 yq = "latest"

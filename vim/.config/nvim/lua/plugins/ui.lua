@@ -34,7 +34,8 @@ return {
       sync_install = false,
       auto_install = true,
       highlight = { enable = true },
-      indent = { enable = true },
+      -- markdown ではコードブロック内（mermaid 等の injection）で Enter ごとに字下げが増えるため無効化
+      indent = { enable = true, disable = { "markdown", "mdx" } },
     },
     config = function(_, opts)
       require("nvim-treesitter.configs").setup(opts)

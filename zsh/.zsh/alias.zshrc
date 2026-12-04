@@ -51,7 +51,6 @@ alias kurage="~/git/kurage"
 alias pwdc="pwd | pbcopy"
 alias gui="lazygit"
 alias vitask="vi ~/private/task.md"
-alias dynamo="node ~/dynamo/dynamo.js"
 alias gdiff="git-split-diffs --color"
 alias imgcat="imgcat_tmux"
 alias lzd="lazydocker"
@@ -105,3 +104,5 @@ alias wpass="vi ~/admin/password.md"
 
 # assume
 alias assume=". assume"
+
+alias dynamo="DYNAMO_ENDPOINT=https://dynamodb.ap-northeast-1.amazonaws.com AWS_REGION=ap-northeast-1 pnpm dlx dynamodb-admin"
