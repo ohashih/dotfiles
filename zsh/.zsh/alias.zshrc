@@ -87,7 +87,7 @@ alias aws-main="pushd ~/.aws && git checkout main && popd"
 alias aws-flex="pushd ~/.aws && git checkout flex && popd"
 alias aws-kurage="pushd ~/.aws && git checkout kurage && popd"
 alias aws-aba="pushd ~/.aws && git checkout aba && popd"
-alias aws-sso="pushd ~/.aws && git checkout sso && popd"
+#alias aws-sso="pushd ~/.aws && git checkout sso && popd"
 alias aws-test-sso="pushd ~/.aws && git checkout test-sso && popd"
 alias aws-test-claude="pushd ~/.aws && git checkout test-claude && popd"
 
@@ -106,3 +106,8 @@ alias wpass="vi ~/admin/password.md"
 alias assume=". assume"
 
 alias dynamo="DYNAMO_ENDPOINT=https://dynamodb.ap-northeast-1.amazonaws.com AWS_REGION=ap-northeast-1 pnpm dlx dynamodb-admin"
+
+# AWS
+alias sso-prod='aws sso login --sso-session aucnet'
+alias sso-test='aws sso login --sso-session aucnet-eval'
+alias sso-all='sso-prod && sso-eval'

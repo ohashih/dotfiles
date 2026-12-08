@@ -1,15 +1,15 @@
 [tools]
 nodejs = '26.14.0'
 python = '3.15.2'
-awscli = '2.42.1'
+awscli = '2.43.3'
 go = "1.27.4"
-terraform = '1.17.2'
+terraform = '1.17.3'
 rust="1.100.0"
 direnv="2.38.2"
 usage = "7.3.0"
 aws-sam-cli="1.172.1"
 lazydocker="latest"
-pnpm = "12.25.1"
+pnpm = "12.26.0"
 opentofu = "1.13.0"
 jq = "latest"
 yq = "latest"
